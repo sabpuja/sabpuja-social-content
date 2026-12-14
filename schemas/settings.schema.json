@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SabPuja settings",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "brand",
+    "timezone",
+    "default_publish_time",
+    "posts_per_day",
+    "default_slide_count",
+    "platforms",
+    "publishing",
+    "media"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "brand": {
+      "const": "SabPuja"
+    },
+    "timezone": {
+      "const": "Asia/Kolkata"
+    },
+    "default_publish_time": {
+      "type": "string",
+      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
+    "posts_per_day": {
+      "const": 1
+    },
+    "default_slide_count": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 99
+    },
+    "platforms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instagram",
+        "facebook"
+      ],
+      "properties": {
+        "instagram": {
+          "type": "boolean"
+        },
+        "facebook": {
+          "type": "boolean"
+        }
+      }
+    },
+    "publishing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "dry_run",
+        "require_approval",
+        "prevent_duplicates",
+        "max_retries",
+        "skip_missing_content",
+        "allow_automatic_content_generation",
+        "allow_caption_modification"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "dry_run": {
+          "type": "boolean"
+        },
+        "require_approval": {
+          "const": true
+        },
+        "prevent_duplicates": {
+          "const": true
+        },
+        "max_retries": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "skip_missing_content": {
+          "const": true
+        },
+        "allow_automatic_content_generation": {
+          "const": false
+        },
+        "allow_caption_modification": {
+          "const": false
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "preferred_format",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "source": {
+          "const": "github_raw"
+        },
+        "preferred_format": {
+          "const": "jpeg"
+        },
+        "width": {
+          "const": 1080
+        },
+        "height": {
+          "const": 1350
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "publishing": {
+            "properties": {
+              "enabled": {
+                "const": false
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "publishing": {
+            "properties": {
+              "dry_run": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

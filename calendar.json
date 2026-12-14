@@ -1,0 +1,500 @@
+{
+  "schema_version": "1.0",
+  "brand": "SabPuja",
+  "timezone": "Asia/Kolkata",
+  "default_publish_time": "07:00",
+  "publishing_frequency": "daily",
+  "posts_per_day": 1,
+  "entries": [
+    {
+      "post_id": "sabpuja-2026-12-14",
+      "date": "2026-12-14",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-14/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-15",
+      "date": "2026-12-15",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-15/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-16",
+      "date": "2026-12-16",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-16/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-17",
+      "date": "2026-12-17",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-17/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-18",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-18/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-19",
+      "date": "2026-12-19",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-19/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-20",
+      "date": "2026-12-20",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-20/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-21",
+      "date": "2026-12-21",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-21/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-22",
+      "date": "2026-12-22",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-22/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-23",
+      "date": "2026-12-23",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-23/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-24",
+      "date": "2026-12-24",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-24/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-25",
+      "date": "2026-12-25",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-25/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-26",
+      "date": "2026-12-26",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-26/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-27",
+      "date": "2026-12-27",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-27/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-28",
+      "date": "2026-12-28",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-28/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-29",
+      "date": "2026-12-29",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-29/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-30",
+      "date": "2026-12-30",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-30/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2026-12-31",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2026/12-december/2026-12-31/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-01",
+      "date": "2027-01-01",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-01/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-02",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-02/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-03",
+      "date": "2027-01-03",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-03/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-04",
+      "date": "2027-01-04",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-04/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-05",
+      "date": "2027-01-05",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-05/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-06",
+      "date": "2027-01-06",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-06/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-07",
+      "date": "2027-01-07",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-07/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-08",
+      "date": "2027-01-08",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-08/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-09",
+      "date": "2027-01-09",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-09/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-10",
+      "date": "2027-01-10",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-10/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-11",
+      "date": "2027-01-11",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-11/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-12",
+      "date": "2027-01-12",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-12/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-13",
+      "date": "2027-01-13",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-13/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-14",
+      "date": "2027-01-14",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-14/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-15",
+      "date": "2027-01-15",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-15/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-16",
+      "date": "2027-01-16",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-16/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-17",
+      "date": "2027-01-17",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-17/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-18",
+      "date": "2027-01-18",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-18/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-19",
+      "date": "2027-01-19",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-19/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-20",
+      "date": "2027-01-20",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-20/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-21",
+      "date": "2027-01-21",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-21/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-22",
+      "date": "2027-01-22",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-22/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-23",
+      "date": "2027-01-23",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-23/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-24",
+      "date": "2027-01-24",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-24/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-25",
+      "date": "2027-01-25",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-25/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-26",
+      "date": "2027-01-26",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-26/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-27",
+      "date": "2027-01-27",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-27/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-28",
+      "date": "2027-01-28",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-28/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-29",
+      "date": "2027-01-29",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-29/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-30",
+      "date": "2027-01-30",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-30/post.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "post_id": "sabpuja-2027-01-31",
+      "date": "2027-01-31",
+      "time": "07:00",
+      "title": "Unassigned draft",
+      "category": "spiritual-knowledge",
+      "manifest": "content/2027/01-january/2027-01-31/post.json",
+      "status": "draft",
+      "approved": false
+    }
+  ]
+}

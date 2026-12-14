@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SabPuja post",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "post_id",
+    "brand",
+    "title",
+    "category",
+    "language",
+    "content_type",
+    "publish_date",
+    "publish_time",
+    "timezone",
+    "status",
+    "approved",
+    "platforms",
+    "media",
+    "hashtags_file",
+    "pinned_comment_file",
+    "research"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "post_id": {
+      "type": "string",
+      "pattern": "^sabpuja-[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "brand": {
+      "const": "SabPuja"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "festival",
+        "vrat",
+        "puja-vidhi",
+        "hindu-traditions",
+        "spiritual-knowledge",
+        "deity",
+        "temple",
+        "pilgrimage",
+        "mantra",
+        "scripture",
+        "devotional-story",
+        "religious-significance"
+      ]
+    },
+    "language": {
+      "enum": [
+        "en",
+        "hi",
+        "hinglish",
+        "bilingual"
+      ]
+    },
+    "content_type": {
+      "const": "carousel"
+    },
+    "publish_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "publish_time": {
+      "type": "string",
+      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
+    "timezone": {
+      "const": "Asia/Kolkata"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "ready",
+        "archived"
+      ]
+    },
+    "approved": {
+      "type": "boolean"
+    },
+    "platforms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instagram",
+        "facebook"
+      ],
+      "properties": {
+        "instagram": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "enabled",
+            "post_type",
+            "caption_file",
+            "append_hashtags",
+            "comment_enabled"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "post_type": {
+              "const": "carousel"
+            },
+            "caption_file": {
+              "const": "caption-instagram.txt"
+            },
+            "append_hashtags": {
+              "type": "boolean"
+            },
+            "comment_enabled": {
+              "type": "boolean"
+            }
+          }
+        },
+        "facebook": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "enabled",
+            "post_type",
+            "caption_file",
+            "append_hashtags",
+            "comment_enabled"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "post_type": {
+              "const": "multi_image"
+            },
+            "caption_file": {
+              "const": "caption-facebook.txt"
+            },
+            "append_hashtags": {
+              "type": "boolean"
+            },
+            "comment_enabled": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspect_ratio",
+        "width",
+        "height",
+        "slide_count",
+        "slides"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "const": "4:5"
+        },
+        "width": {
+          "const": 1080
+        },
+        "height": {
+          "const": 1350
+        },
+        "slide_count": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 99
+        },
+        "slides": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 99,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^slide-[0-9]{2}\\.jpg$"
+          }
+        }
+      }
+    },
+    "hashtags_file": {
+      "const": "hashtags.txt"
+    },
+    "pinned_comment_file": {
+      "const": "pinned-comment.txt"
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sources",
+        "fact_checked",
+        "festival_date_verified"
+      ],
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "fact_checked": {
+          "type": "boolean"
+        },
+        "festival_date_verified": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ready"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "approved": {
+            "const": true
+          },
+          "research": {
+            "properties": {
+              "fact_checked": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "approved": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "ready"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ready"
+          },
+          "category": {
+            "const": "festival"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "research": {
+            "properties": {
+              "festival_date_verified": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

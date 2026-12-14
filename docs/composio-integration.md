@@ -1,0 +1,3 @@
+# Proposed Composio integration
+
+The existing composio-social connection is reported configured and tested. This repository does not use or verify its credentials. During the separate integration, discover actual Instagram and Facebook tools and inspect their argument schemas, account permissions, media limits, publishing verification and comment support. Test raw immutable GitHub image URLs, ordering, a VPS media fallback if needed, and exact caption assembly. Verify each resulting remote ID and independently reconcile any uncertain mutation. Do not assume tool names, pinning support, account identifiers or API parameters.

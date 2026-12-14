@@ -1,0 +1,3 @@
+jsonschema>=4.23,<5
+Pillow>=11,<14
+tzdata>=2025.1

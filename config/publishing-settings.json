@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "brand": "SabPuja",
+  "timezone": "Asia/Kolkata",
+  "default_publish_time": "07:00",
+  "posts_per_day": 1,
+  "default_slide_count": 7,
+  "platforms": {
+    "instagram": true,
+    "facebook": true
+  },
+  "publishing": {
+    "enabled": false,
+    "dry_run": true,
+    "require_approval": true,
+    "prevent_duplicates": true,
+    "max_retries": 3,
+    "skip_missing_content": true,
+    "allow_automatic_content_generation": false,
+    "allow_caption_modification": false
+  },
+  "media": {
+    "source": "github_raw",
+    "preferred_format": "jpeg",
+    "width": 1080,
+    "height": 1350
+  }
+}

@@ -1,0 +1,3 @@
+# Manual carousel design prompt
+
+Design [count] distinct portrait slides, 1080 x 1350 pixels (4:5), for the approved topic and copy. Use only supplied SabPuja brand references. Preserve religious iconography respectfully, use readable type, consistent hierarchy and unique artwork per slide. Export optimized JPEGs as slide-01.jpg onward, in order. Do not invent logos, fonts, colors or watermarks. Flag missing brand references, rights concerns and factual uncertainty. Submit as draft for review.

@@ -1,0 +1,3 @@
+# Architecture
+
+Manual ChatGPT/Gemini creation -> owner review -> public GitHub content -> scheduled Hermes retrieval on Hostinger -> existing composio-social MCP -> Instagram/Facebook. The repository handles deterministic indexing, validation and read-only selection. Hermes will own private execution, platform reconciliation and the ledger. The only shared public interface is validated content and immutable commit-based image URLs. No paid AI API or automatic generation is required.

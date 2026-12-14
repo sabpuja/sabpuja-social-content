@@ -1,0 +1,3 @@
+# Content workflow
+
+Plan the monthly slate, verifying upcoming Hindu festivals and regional observance dates before prioritizing them. Fill remaining slots with evergreen topics. Use templates to prepare manual drafts, retain research references and rights evidence, then request owner review for text, artwork, religious accuracy and branding. Add the real assets to the date folder. Approval requires both ready status and approved true, fact checking, sources and verified festival date where applicable. Regenerate the calendar and run tests before pushing the reviewed changes. Corrections require renewed review. Do not use public GitHub for private drafts or embargoed material.

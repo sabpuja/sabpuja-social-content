@@ -1,0 +1,3 @@
+# Troubleshooting
+
+A no_content result is normal when the day is absent or draft. Do not backfill automatically. Stale calendar: run generate_calendar.py and review the diff. Missing or malformed ready JPEG: obtain corrected approved art and re-review. Invalid date/slot or path: use the canonical date package and regenerate. Uncommitted selected content: review, commit and verify the remote main SHA. Raw image URL failure: test compatibility and a verified identical-byte HTTPS fallback during integration. On ambiguous publication or partial failure, reconcile the private ledger and remote post IDs before retry. Live disabled or dry-run means no mutations.

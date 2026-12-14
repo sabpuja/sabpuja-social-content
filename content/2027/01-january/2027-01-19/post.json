@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "post_id": "sabpuja-2027-01-19",
+  "brand": "SabPuja",
+  "title": "Unassigned draft",
+  "category": "spiritual-knowledge",
+  "language": "en",
+  "content_type": "carousel",
+  "publish_date": "2027-01-19",
+  "publish_time": "07:00",
+  "timezone": "Asia/Kolkata",
+  "status": "draft",
+  "approved": false,
+  "platforms": {
+    "instagram": {
+      "enabled": true,
+      "post_type": "carousel",
+      "caption_file": "caption-instagram.txt",
+      "append_hashtags": true,
+      "comment_enabled": true
+    },
+    "facebook": {
+      "enabled": true,
+      "post_type": "multi_image",
+      "caption_file": "caption-facebook.txt",
+      "append_hashtags": true,
+      "comment_enabled": false
+    }
+  },
+  "media": {
+    "aspect_ratio": "4:5",
+    "width": 1080,
+    "height": 1350,
+    "slide_count": 7,
+    "slides": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg"
+    ]
+  },
+  "hashtags_file": "hashtags.txt",
+  "pinned_comment_file": "pinned-comment.txt",
+  "research": {
+    "sources": [],
+    "fact_checked": false,
+    "festival_date_verified": false
+  }
+}

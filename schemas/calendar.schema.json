@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SabPuja calendar",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "brand",
+    "timezone",
+    "default_publish_time",
+    "publishing_frequency",
+    "posts_per_day",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "brand": {
+      "const": "SabPuja"
+    },
+    "timezone": {
+      "const": "Asia/Kolkata"
+    },
+    "default_publish_time": {
+      "type": "string",
+      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
+    "publishing_frequency": {
+      "const": "daily"
+    },
+    "posts_per_day": {
+      "const": 1
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "post_id",
+          "date",
+          "time",
+          "title",
+          "category",
+          "manifest",
+          "status",
+          "approved"
+        ],
+        "properties": {
+          "post_id": {
+            "type": "string",
+            "pattern": "^sabpuja-[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "time": {
+            "type": "string",
+            "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "festival",
+              "vrat",
+              "puja-vidhi",
+              "hindu-traditions",
+              "spiritual-knowledge",
+              "deity",
+              "temple",
+              "pilgrimage",
+              "mantra",
+              "scripture",
+              "devotional-story",
+              "religious-significance"
+            ]
+          },
+          "manifest": {
+            "type": "string",
+            "pattern": "^content/[0-9]{4}/[0-9]{2}-[a-z]+/[0-9]{4}-[0-9]{2}-[0-9]{2}/post\\.json$"
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "ready",
+              "archived"
+            ]
+          },
+          "approved": {
+            "type": "boolean"
+          }
+        }
+      },
+      "uniqueItems": true
+    }
+  }
+}

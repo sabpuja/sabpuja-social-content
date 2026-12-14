@@ -1,0 +1,3 @@
+# Proposed daily publishing workflow
+
+At the scheduled local time fetch reviewed main, validate, select today's approved package, enforce settings and platform gates, then check the private ledger. Resolve and verify immutable ordered images. For each enabled platform, use the verified publishing operation, verify the remote result and record its ID; then optionally comment. On partial failure retry only the failed platform; reconcile uncertain outcomes before retry. No automatic regeneration, historical catch-up or caption modification. Dry-run is mandatory until separate acceptance and explicit activation.

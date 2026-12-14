@@ -1,0 +1,3 @@
+# Manual content-generation prompt
+
+Create one SabPuja devotional carousel draft for [date, topic, audience, language and category]. Prioritize a festival only when the date and regional convention have been verified using reliable sources. Supply source references, distinguish tradition from factual claims, avoid guarantees or invented religious details, and flag uncertainty. Provide a seven-slide default outline (or specified count), separate plain-text Instagram and Facebook captions, whitespace-separated relevant hashtags and an optional engagement comment. Do not mark anything approved. Use approved brand materials only and preserve the exact final text after review.
