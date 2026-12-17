@@ -25,6 +25,10 @@ class ContentTests(unittest.TestCase):
         self.root = Path(self.temp.name).resolve()
         for folder in ("schemas", "templates", "config"):
             shutil.copytree(ROOT / folder, self.root / folder)
+        settings_path = self.root / "config/publishing-settings.json"
+        cfg = read_json(settings_path)
+        cfg["publishing"].update(enabled=False, dry_run=True)
+        write_json(settings_path, cfg)
         (self.root / "content").mkdir()
         self.day = date(2027, 1, 1)
         self.folder = scaffold(self.root, self.day, "Reviewed fixture", slide_count=2)
@@ -118,6 +122,23 @@ class ContentTests(unittest.TestCase):
         p = self.ready()
         p["category"] = "festival"
         write_json(self.manifest, p)
+        with self.assertRaises(Invalid):
+            validate_post(self.root, self.manifest)
+
+    def test_source_free_reflection_requires_review(self):
+        post = self.ready()
+        post["research"]["sources"] = []
+        write_json(self.manifest, post)
+        with self.assertRaisesRegex(Invalid, "research sources"):
+            validate_post(self.root, self.manifest)
+        post["research"]["original_reflection"] = True
+        write_json(self.manifest, post)
+        with self.assertRaises(Invalid):
+            validate_post(self.root, self.manifest)
+        write_json(self.folder / "research-notes.json", {"sources": [], "calendar_verified": False, "fact_check_scope": "Original reflection; no factual claims."})
+        self.assertTrue(validate_post(self.root, self.manifest)["approved"])
+        post["category"] = "festival"
+        write_json(self.manifest, post)
         with self.assertRaises(Invalid):
             validate_post(self.root, self.manifest)
 

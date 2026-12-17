@@ -9,15 +9,15 @@
   "publish_date": "2026-12-30",
   "publish_time": "07:00",
   "timezone": "Asia/Kolkata",
-  "status": "draft",
-  "approved": false,
+  "status": "ready",
+  "approved": true,
   "platforms": {
     "instagram": {
       "enabled": true,
       "post_type": "carousel",
       "caption_file": "caption-instagram.txt",
       "append_hashtags": true,
-      "comment_enabled": true
+      "comment_enabled": false
     },
     "facebook": {
       "enabled": true,
@@ -49,7 +49,7 @@
       "https://www.drikpanchang.com/panchang/day-panchang.html?date=30%2F12%2F2026",
       "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html?lang=en&year=2026"
     ],
-    "fact_checked": false,
+    "fact_checked": true,
     "festival_date_verified": true
   }
 }

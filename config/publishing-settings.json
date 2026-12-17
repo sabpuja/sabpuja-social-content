@@ -10,8 +10,8 @@
     "facebook": true
   },
   "publishing": {
-    "enabled": false,
-    "dry_run": true,
+    "enabled": true,
+    "dry_run": false,
     "require_approval": true,
     "prevent_duplicates": true,
     "max_retries": 3,

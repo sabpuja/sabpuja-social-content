@@ -9,15 +9,15 @@
   "publish_date": "2026-12-31",
   "publish_time": "07:00",
   "timezone": "Asia/Kolkata",
-  "status": "draft",
-  "approved": false,
+  "status": "ready",
+  "approved": true,
   "platforms": {
     "instagram": {
       "enabled": true,
       "post_type": "carousel",
       "caption_file": "caption-instagram.txt",
       "append_hashtags": true,
-      "comment_enabled": true
+      "comment_enabled": false
     },
     "facebook": {
       "enabled": true,
@@ -46,7 +46,8 @@
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
     "sources": [],
-    "fact_checked": false,
-    "festival_date_verified": false
+    "fact_checked": true,
+    "festival_date_verified": false,
+    "original_reflection": true
   }
 }

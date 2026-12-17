@@ -9,15 +9,15 @@
   "publish_date": "2026-12-24",
   "publish_time": "07:00",
   "timezone": "Asia/Kolkata",
-  "status": "draft",
-  "approved": false,
+  "status": "ready",
+  "approved": true,
   "platforms": {
     "instagram": {
       "enabled": true,
       "post_type": "carousel",
       "caption_file": "caption-instagram.txt",
       "append_hashtags": true,
-      "comment_enabled": true
+      "comment_enabled": false
     },
     "facebook": {
       "enabled": true,
@@ -48,9 +48,10 @@
     "sources": [
       "https://www.drikpanchang.com/festivals/arudra-darshan/arudra-darshan-date-time.html?year=2026",
       "https://panchangtime.com/festivals/arudra-darshan/chennai",
-      "https://navapanchangam.com/panchangam/chennai/2026-12-24"
+      "https://navapanchangam.com/panchangam/chennai/2026-12-24",
+      "https://museumsofindia.gov.in/repository/record/im_kol-11000-A9983-10357"
     ],
-    "fact_checked": false,
+    "fact_checked": true,
     "festival_date_verified": true
   }
 }
