@@ -215,6 +215,9 @@
         },
         "festival_date_verified": {
           "type": "boolean"
+        },
+        "original_reflection": {
+          "const": true
         }
       }
     }

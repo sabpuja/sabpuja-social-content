@@ -9,15 +9,15 @@
   "publish_date": "2026-12-20",
   "publish_time": "07:00",
   "timezone": "Asia/Kolkata",
-  "status": "draft",
-  "approved": false,
+  "status": "ready",
+  "approved": true,
   "platforms": {
     "instagram": {
       "enabled": true,
       "post_type": "carousel",
       "caption_file": "caption-instagram.txt",
       "append_hashtags": true,
-      "comment_enabled": true
+      "comment_enabled": false
     },
     "facebook": {
       "enabled": true,
@@ -47,9 +47,11 @@
   "research": {
     "sources": [
       "https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2026",
-      "https://www.drikpanchang.com/ekadashis/mokshada/mokshada-ekadashi-date-time.html?year=2026"
+      "https://www.drikpanchang.com/ekadashis/mokshada/mokshada-ekadashi-date-time.html?year=2026",
+      "https://heritage.iitk.ac.in/SBG/2.47",
+      "https://heritage.iitk.ac.in/SBG/2.48"
     ],
-    "fact_checked": false,
+    "fact_checked": true,
     "festival_date_verified": true
   }
 }

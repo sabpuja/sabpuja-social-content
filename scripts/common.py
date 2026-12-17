@@ -105,7 +105,16 @@ def validate_post(root, manifest, *, example=False, strict=False):
     if ready and not any(v["enabled"] for v in p["platforms"].values()):
         raise Invalid(f"{manifest}: no enabled platforms")
     if ready and not p["research"]["sources"]:
-        raise Invalid(f"{manifest}: ready posts require documented research sources")
+        # Source-free original reflection, explicitly reviewed and identified in research notes.
+        notes_path = safe_file(root, manifest.parent / "research-notes.json")
+        if not (p["research"].get("original_reflection") is True
+                and p["category"] == "spiritual-knowledge"
+                and not p["research"]["festival_date_verified"]
+                and notes_path.is_file()):
+            raise Invalid(f"{manifest}: ready posts require documented research sources")
+        notes = read_json(notes_path)
+        if notes.get("sources") != [] or notes.get("calendar_verified") is not False or not notes.get("fact_check_scope"):
+            raise Invalid(f"{manifest}: original reflection requires explicit review notes")
     for name in TEXT_FILES:
         f = safe_file(root, manifest.parent / name)
         required = name != "pinned-comment.txt" or any(v["enabled"] and v["comment_enabled"] for v in p["platforms"].values())

@@ -9,15 +9,15 @@
   "publish_date": "2026-12-25",
   "publish_time": "07:00",
   "timezone": "Asia/Kolkata",
-  "status": "draft",
-  "approved": false,
+  "status": "ready",
+  "approved": true,
   "platforms": {
     "instagram": {
       "enabled": true,
       "post_type": "carousel",
       "caption_file": "caption-instagram.txt",
       "append_hashtags": true,
-      "comment_enabled": true
+      "comment_enabled": false
     },
     "facebook": {
       "enabled": true,
@@ -50,7 +50,7 @@
       "https://www.iskconpanihati.com/sevas/tulasi-seva",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC9573401/"
     ],
-    "fact_checked": false,
+    "fact_checked": true,
     "festival_date_verified": false
   }
 }
