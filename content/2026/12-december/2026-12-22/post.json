@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-22",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Kannada Hanuman Jayanti",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/kannada/festivals/hanuman-jayanti/hanuman-jayanti-date-time.html?geoname-id=1277333&year=2026",
+      "https://www.drikpanchang.com/kannada/calendar/kannada-calendar.html?geoname-id=1277333&year=2026"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }

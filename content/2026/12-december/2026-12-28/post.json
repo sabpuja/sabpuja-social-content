@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-28",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Pausha Month – Significance and Traditions",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,7 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/panchang/day-panchang.html?date=23%2F12%2F2026",
+      "https://www.drikpanchang.com/panchang/day-panchang.html?date=24%2F12%2F2026",
+      "https://www.drikpanchang.com/panchang/day-panchang.html?date=28%2F12%2F2026"
+    ],
     "fact_checked": false,
     "festival_date_verified": false
   }

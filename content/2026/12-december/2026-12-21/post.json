@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-21",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Soma Pradosh Vrat",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/vrats/pradosha/soma-pradosha/soma-pradosha-date-time.html?date=21%2F12%2F2026",
+      "https://www.drikpanchang.com/vrats/pradoshdates.html?lang=en&year=2026"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }

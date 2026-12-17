@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-21",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-01-cover.jpg",
+      "alt_text": "Shiva lingam, Nandi and lamps in a temple at twilight.",
+      "sha256": "2d19d118feefe44d45ba1916ce7c9bb7fc5bae05ae0ea9c63b6d26f131e280d4"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-02-meaning.jpg",
+      "alt_text": "Shiva lingam in a temple alcove beside three panels on Trayodashi and Pradosh.",
+      "sha256": "910418ac41343df2c18d899ad06b5086591df6967d4a1683f90fcb9fe1c29de6"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-03-significance.jpg",
+      "alt_text": "Devotee praying beside a Shiva shrine with three devotional reflections.",
+      "sha256": "952b93971b3dd435c7212b1aaef794d94c5ab7be2f5072721b444e63cc82f828"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-04-puja-samagri.jpg",
+      "alt_text": "Brass lamp, bilva, water, flowers, incense and prasad with a six-item checklist.",
+      "sha256": "3e63f48e22c85cd73dda94366f3f92ddcf1635a0ca84755ab3b603d1882ef9f3"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-05-puja-steps.jpg",
+      "alt_text": "Devotee offering water to a Shiva lingam with four worship steps.",
+      "sha256": "c68672d27f7461f0b5a8e10dc2977afd558b7d8d2639e4372a3922066a6d20fe"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-06-date-timing.jpg",
+      "alt_text": "Twilight temple courtyard with the New Delhi date and evening puja window.",
+      "sha256": "1782ed2f758ccfae7107fc63d082a6d7a3eaa57207b58bcfd1bbf6434856b11d"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-21-soma-pradosh-vrat-07-reflection.jpg",
+      "alt_text": "Shiva lingam shrine at dusk paired with a closing reflection.",
+      "sha256": "d361207f7a1c73d2ce03cc46059a2cd183bb4f8c9de0a6fc9777984d5681a53d"
+    }
+  ]
+}

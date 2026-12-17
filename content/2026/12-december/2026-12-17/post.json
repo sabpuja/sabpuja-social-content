@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-17",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Masik Durgashtami",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/vrats/masik-durgashtami-dates.html?lang=en",
+      "https://www.drikpanchang.com/panchang/day-panchang.html?date=17%2F12%2F2026&lang=en"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }

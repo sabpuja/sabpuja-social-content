@@ -1,0 +1,66 @@
+{
+  "batch": "05",
+  "date_range": "2026-12-26 to 2026-12-28",
+  "status": "draft",
+  "owner_approval": "pending",
+  "carousel_count": 3,
+  "slides": 21,
+  "distinct_slide_sha256": 21,
+  "distinct_artwork_sha256": 21,
+  "dimensions": "1080 x 1350",
+  "posts": [
+    {
+      "title": "Akhuratha Sankashti Chaturthi",
+      "folder": "2026-12-26-akhuratha-sankashti-chaturthi",
+      "day": 26,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.drikpanchang.com/sankashti/akhuratha/akhuratha-sankashti-date-time.html?geoname-id=1261481&year=2026",
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=26%2F12%2F2026"
+      ],
+      "date_check": "verified for New Delhi",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Mandala Puja – Lord Ayyappa",
+      "folder": "2026-12-27-mandala-puja",
+      "day": 27,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.newindianexpress.com/amp/story/states/kerala/2026/Nov/16/sabarimala-temple-to-open-for-annual-mandala-pilgrimage-season-2",
+        "https://sabarimala.kerala.gov.in/rituals.php?lang=en",
+        "https://sassbharath.org/pages/calendar"
+      ],
+      "date_check": "Sabarimala schedule verified",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Pausha Month – Significance and Traditions",
+      "folder": "2026-12-28-pausha-month-significance",
+      "day": 28,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=23%2F12%2F2026",
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=24%2F12%2F2026",
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=28%2F12%2F2026"
+      ],
+      "date_check": "educational post; Purnimanta Pausha verified for New Delhi, Amanta differs",
+      "status": "draft",
+      "approved": false
+    }
+  ],
+  "visual_adjustment": "All closing slides: moved and narrowed text panel; 27 and 28 Dec slide 6: compact three-column lesson cards to keep faces visible",
+  "caption_review": "Reviewed all six Hindi-first captions and hashtags for clarity, concrete wording and devotional audience fit; consulted blader/humanizer (English-focused) and retained the existing natural copy.",
+  "publication": "No upload or publication performed."
+}

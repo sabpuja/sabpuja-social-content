@@ -1,0 +1,389 @@
+[
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:400",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 28,
+      "w": 952,
+      "h": 498,
+      "bottom": 526
+    },
+    "body": null,
+    "logo": {
+      "x": 453,
+      "y": 28,
+      "w": 174,
+      "h": 174,
+      "bottom": 202
+    },
+    "lessonText": "शिव आराधना, महत्व और सरल पूजा\nMeaning and evening worship",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 1
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 467,
+      "w": 552,
+      "h": 380,
+      "bottom": 847
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "त्रयोदशी तिथि\nThe thirteenth lunar day.\nप्रदोष काल\nEvening Shiva worship.\nसोमवार का प्रदोष\nSoma Pradosh falls on Monday.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 2
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 496,
+      "y": 467,
+      "w": 520,
+      "h": 413,
+      "bottom": 880
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "शिव का स्मरण\nMake time for Shiva devotion.\nशांति और संयम\nReflect with calm and restraint.\nपरिवार की परंपरा\nFollow your family's customs.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 3
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 90,
+      "y": 465,
+      "w": 900,
+      "h": 334,
+      "bottom": 799
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "दीपक\nDiya\nबेलपत्र\nBilva leaves\nस्वच्छ जल\nClean water\nफूल\nFlowers\nधूप\nIncense\nप्रसाद\nPrasad",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 4
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Inter:700",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 502,
+      "y": 468,
+      "w": 516,
+      "h": 457,
+      "bottom": 925
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "1\nपूजा स्थान साफ करें\nPrepare a clean prayer space.\n2\nदीप जलाएँ\nLight a diya safely.\n3\nजल और बेलपत्र अर्पित करें\nOffer water and bilva as customary.\n4\nशिव नाम का जप करें\nChant Om Namah Shivaya.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1159,
+        1358
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 5
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 135,
+      "y": 474,
+      "w": 810,
+      "h": 380,
+      "bottom": 854
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "सोमवार, 21 दिसंबर\n21 December 2026 • New Delhi\nशाम 5:36 से 8:13 बजे\nPuja window • IST, Drik Panchang\nस्थानीय समय देखें\nTimings differ by location.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 6
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 25,
+      "w": 952,
+      "h": 422,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 505,
+      "w": 730,
+      "h": 273,
+      "bottom": 778
+    },
+    "logo": {
+      "x": 453,
+      "y": 25,
+      "w": 174,
+      "h": 174,
+      "bottom": 199
+    },
+    "lessonText": "मन में शांति और जीवन में संयम बनाए रखें।\nMake room for calm and self-restraint.\nश्रद्धा से अपनी परंपरा निभाएँ।\nObserve with devotion and respect.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 7
+  }
+]

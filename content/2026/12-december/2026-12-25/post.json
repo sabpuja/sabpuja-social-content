@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-25",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Tulsi – Sacred Plant and Spiritual Significance",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,7 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://deityworship.com/tulasi-worship/",
+      "https://www.iskconpanihati.com/sevas/tulasi-seva",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9573401/"
+    ],
     "fact_checked": false,
     "festival_date_verified": false
   }

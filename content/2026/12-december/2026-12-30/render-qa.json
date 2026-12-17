@@ -1,0 +1,389 @@
+[
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:400",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 28,
+      "w": 952,
+      "h": 471,
+      "bottom": 499
+    },
+    "body": null,
+    "logo": {
+      "x": 453,
+      "y": 28,
+      "w": 174,
+      "h": 174,
+      "bottom": 202
+    },
+    "lessonText": "भगवान काल भैरव की आराधना\nA day of devotion to Kala Bhairava",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 1
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 467,
+      "w": 552,
+      "h": 380,
+      "bottom": 847
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "कृष्ण पक्ष की अष्टमी\nThe eighth waning lunar day.\nभैरव आराधना\nHonors Lord Bhairava.\nमासिक परंपरा\nObserved each lunar month.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 2
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 496,
+      "y": 467,
+      "w": 520,
+      "h": 380,
+      "bottom": 847
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "शिव का स्वरूप\nA form of Lord Shiva.\nसमय का सम्मान\nReflect on the value of time.\nआत्मसंयम\nPractice self-discipline.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 3
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 90,
+      "y": 465,
+      "w": 900,
+      "h": 334,
+      "bottom": 799
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "दीपक\nLamp\nजल\nWater\nफूल\nFlowers\nफल\nFruit\nधूप\nIncense\nप्रार्थना\nPrayer",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 4
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Inter:700",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 688,
+      "y": 456,
+      "w": 360,
+      "h": 375,
+      "bottom": 831
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "1\nस्थान साफ करें\nPrepare a clean space.\n2\nदीप सुरक्षित जलाएँ\nLight a lamp safely.\n3\nभैरव का स्मरण करें\nOffer a prayer.\n4\nपरिवार की रीति अपनाएँ\nFollow your household custom.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 5
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 458,
+      "w": 952,
+      "h": 170,
+      "bottom": 628
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "स्थानीय पंचांग\nCheck your local calendar.\nस्वास्थ्य का ध्यान\nFast only if appropriate.\nशांत चिंतन\nReflect on your actions.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 6
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 25,
+      "w": 952,
+      "h": 422,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 458,
+      "w": 656,
+      "h": 232,
+      "bottom": 690
+    },
+    "logo": {
+      "x": 453,
+      "y": 25,
+      "w": 174,
+      "h": 174,
+      "bottom": 199
+    },
+    "lessonText": "समय का सम्मान करें।\nValue the time you have.\nसंयम से काम लें।\nAct with self-discipline.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 7
+  }
+]

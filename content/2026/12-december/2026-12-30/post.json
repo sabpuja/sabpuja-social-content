@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-30",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Kalashtami – Lord Kalabhairava",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/panchang/day-panchang.html?date=30%2F12%2F2026",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html?lang=en&year=2026"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }
