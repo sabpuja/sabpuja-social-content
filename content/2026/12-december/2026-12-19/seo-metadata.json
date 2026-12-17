@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-01-cover.jpg",
+      "alt_text": "Lord Vishnu shrine and a traditional temple doorway with lamps. The cover introduces preparation for Vaikuntha Ekadashi.",
+      "sha256": "b674cb24cb1c254e4d9759912e69bba4940754db112c073bc3ae47014b8f4b28"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-02-meaning.jpg",
+      "alt_text": "Vishnu temple shrine beside three panels on the observance, prayer and Vaikuntha Dwaram.",
+      "sha256": "f9668cfa55132c4d9842a0af32092a3b2a2f32c2d274caecaf75bc622df0cee3"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-03-sacred-doorway.jpg",
+      "alt_text": "Devotees near an ornate South Indian temple doorway, alongside explanations of the tradition and practical visitor guidance.",
+      "sha256": "ca7e5f265bd0a484381376b78dee9365053550498f4105224696b55abc6489b6"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-04-preparation-checklist.jpg",
+      "alt_text": "A brass diya, tulsi leaves, fruit, water and prayer book in a warm Vishnu devotional still life.",
+      "sha256": "1b3285c820e790ad308fe4b043613f3ee2f5174b64582bce59f3034f53d2438e"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-05-preparation-steps.jpg",
+      "alt_text": "A family prepares a Vishnu prayer corner, with four numbered bilingual preparation steps.",
+      "sha256": "ca7baaf678d2ed9c0133cf9606c48298442e449d51c390a9b93bce3af1afc495"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-06-date.jpg",
+      "alt_text": "A serene golden temple courtyard with panels clearly distinguishing preparation on 19 December from observance on 20 December.",
+      "sha256": "525b46add055469f6afce953494ddc17a037d079759ed10d91d2c7f2268cf7f7"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-19-vaikuntha-ekadashi-07-reflection.jpg",
+      "alt_text": "A serene Vishnu shrine with lamps and tulsi leaves, paired with a bilingual closing reflection.",
+      "sha256": "97d0ddcd8130c116d907ae0b37ee7f0a78378cea7b439c2e671e870a8eee5a1f"
+    }
+  ]
+}

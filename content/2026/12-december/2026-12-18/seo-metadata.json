@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-18",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-18-kharmas-01-cover.jpg",
+      "alt_text": "Winter sunrise over a sandstone temple, with a copper water vessel and prayer offerings. The cover introduces Kharmas.",
+      "sha256": "b6b8f1c8b883eff30bf835a32cbccbe3e7583f65dec5114e9c6ec5d720c390f8"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-18-kharmas-02-meaning.jpg",
+      "alt_text": "Bilingual solar-month explanation beside a carved sun motif in a golden sandstone temple.",
+      "sha256": "571a66be4ed855cfa114add6b441caf6b3c5bc555fe685d644108f1f38b04831"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-18-kharmas-03-significance.jpg",
+      "alt_text": "A family offers a warm blanket to an elder. Panels explain devotion, service and simplicity.",
+      "sha256": "2deb66dd80c5775f667c6247dff0f119b4302ba012d703b12f556fc8177ae954"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-18-kharmas-04-daily-practices.jpg",
+      "alt_text": "A warm devotional still life with a copper vessel, diya, scripture and grain, plus six practical traditions.",
+      "sha256": "94239aaa2f37c58a6d00531e48b7815b2aa7a9b945857951b27b97818cdc925a"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-18-kharmas-05-customs.jpg",
+      "alt_text": "A family plans a ceremony in a temple courtyard. Four panels describe customary postponements and continued daily life.",
+      "sha256": "0c0fb42844d77d03454df5df7d73e6464b3fcd19cce9c46b4de2efb2f4cfea64"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-18-kharmas-06-regional-traditions.jpg",
+      "alt_text": "A sunlit temple vista with date range and a note about regional devotional traditions.",
+      "sha256": "5e826c7e7341ba97954a677358ecfb8c6240ff40fd2cc8c7e32261e84670434c"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-18-kharmas-07-reflection.jpg",
+      "alt_text": "A serene prayer corner with warm winter light and a bilingual reflection on devotion, service and family customs.",
+      "sha256": "739498cdede8b24fff230278dd327657233c794badcde2086e3ffc63d8cfd347"
+    }
+  ]
+}

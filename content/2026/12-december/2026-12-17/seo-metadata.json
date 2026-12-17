@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-01-cover.jpg",
+      "alt_text": "Maa Durga in a red sari with a lion, a devotee and red flowers in a sandstone temple courtyard. Cover introduces Masik Durgashtami and simple worship.",
+      "sha256": "b1648193eca69e79e45ac98654c78bc3ba4b64ad7d8bc1aa82057edeae226a03"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-02-meaning.jpg",
+      "alt_text": "A Durga shrine and lion beside three bilingual facts about the monthly Shukla Ashtami observance and worship.",
+      "sha256": "fc1316e740201c67d538a14d011305df9fa61cf3376d7370ae16900c70ab136d"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-03-significance.jpg",
+      "alt_text": "A mother and daughter pray near a temple pillar. Three panels explain courage, compassion and devotion.",
+      "sha256": "4e8802de331e137dee75ccc2c44062b0a8d34ddf119ceb772da8cdddc0d65e66"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-04-puja-samagri.jpg",
+      "alt_text": "Brass diya, red hibiscus, kumkum, incense, water and prasad in a temple setting. Bilingual checklist gives optional puja items.",
+      "sha256": "b2d97db640045e5b33adc523fb8980f5b059e7381913bf6bb85bf7f9eedf142b"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-05-puja-steps.jpg",
+      "alt_text": "A woman lights a diya near a Durga shrine. Four bilingual steps explain a simple home prayer.",
+      "sha256": "c01f143ca6002a13e8b50e47f0afb6578a397cf403e9adb559aa7ba631a229fc"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-06-date-traditions.jpg",
+      "alt_text": "Temple courtyard and waxing-moon motif with three panels showing the New Delhi observance date, lunar day and optional fasting.",
+      "sha256": "b63c1051a0d4bebc10724404d7941fae1de09f1042b5737021bd20b2baa02f2c"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-17-masik-durgashtami-07-reflection.jpg",
+      "alt_text": "Durga shrine with flowers and diyas beneath a bilingual closing thought about courage, compassion and family traditions.",
+      "sha256": "3153755c5724a87df6bae0fa3a6602b29e7070f1a9e72e0320426c8a4872c48b"
+    }
+  ]
+}

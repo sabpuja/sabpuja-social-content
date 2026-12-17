@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-01-cover.jpg",
+      "alt_text": "Lord Hanuman in a Karnataka temple shrine with flowers, lamps and devotee.",
+      "sha256": "0cc16909478607c0eebab4d18ca0043c11aedd6af3292f7ce92ca2506fedf7f4"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-02-meaning.jpg",
+      "alt_text": "Anjaneya shrine beside panels explaining Hanuman Vratam.",
+      "sha256": "cb12cf032ff14d98904039cd06ff6416ce86c7f22fe551f6c720c99bef71b2bd"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-03-significance.jpg",
+      "alt_text": "Family offering a meal in a temple courtyard alongside lessons on courage, devotion and service.",
+      "sha256": "0ef0925a89db4bb5aa1f158a9145a380ea68af0f8badd5f6b2b72ce7c8858ceb"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-04-puja-samagri.jpg",
+      "alt_text": "Brass lamp, flowers, water, fruit and prayer book with a six-item checklist.",
+      "sha256": "0f0e5a13b16ad9622504b37bd545d601f5e321894c0cf5bba5e736c38cbdd0d6"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-05-puja-steps.jpg",
+      "alt_text": "Family praying at home Hanuman shrine beside four worship suggestions.",
+      "sha256": "aeded8e88b685c21d5ca3a50cc794e234b07f328f31618cbe1459e45a590c4c2"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-06-date-regional-customs.jpg",
+      "alt_text": "Karnataka temple courtyard with Bengaluru date, lunar day and regional observance notes.",
+      "sha256": "f14186fb6a4ef3dcfeb954de38bd37416af0045be6d15f88456fa43828d3576d"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-22-kannada-hanuman-jayanti-07-reflection.jpg",
+      "alt_text": "Anjaneya shrine with floral garland and diya alongside a closing devotional message.",
+      "sha256": "8ac25ba3bf9ddfac43128521f0686bb8b696a3060d6f5c8f9b84c68835dedfb0"
+    }
+  ]
+}

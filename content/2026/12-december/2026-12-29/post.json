@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-29",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Hanuman Chalisa – Meaning and Significance",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,7 +45,10 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://hanumansharan.com/hanuman-chalisa/lyrics/",
+      "https://avhigatakhara.org/en/resources/chants/hanuman-chalisa"
+    ],
     "fact_checked": false,
     "festival_date_verified": false
   }

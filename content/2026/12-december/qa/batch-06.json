@@ -1,0 +1,61 @@
+{
+  "batch": "06",
+  "date_range": "2026-12-29 to 2026-12-31",
+  "status": "draft",
+  "owner_approval": "pending",
+  "carousel_count": 3,
+  "slides": 21,
+  "distinct_slide_sha256": 21,
+  "distinct_artwork_sha256": 21,
+  "dimensions": "1080 x 1350",
+  "posts": [
+    {
+      "title": "Hanuman Chalisa – Meaning and Significance",
+      "folder": "2026-12-29-hanuman-chalisa-meaning",
+      "day": 29,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://hanumansharan.com/hanuman-chalisa/lyrics/",
+        "https://avhigatakhara.org/en/resources/chants/hanuman-chalisa"
+      ],
+      "date_check": "editorial date; traditional attribution and structure checked",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Kalashtami – Lord Kalabhairava",
+      "folder": "2026-12-30-kalashtami-kalabhairava",
+      "day": 30,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=30%2F12%2F2026",
+        "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html?lang=en&year=2026"
+      ],
+      "date_check": "verified for New Delhi against Drik Panchang annual and daily listings",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Spiritual Lessons and Gratitude for the Year",
+      "folder": "2026-12-31-year-end-spiritual-gratitude",
+      "day": 31,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [],
+      "date_check": "editorial date; no religious calendar claim",
+      "status": "draft",
+      "approved": false
+    }
+  ],
+  "visual_adjustment": "29 and 30 December cover badges raised and slide 5 panels shifted right; 29 December slide 6 cards compressed; 31 December slide 3 moved to three upper cards. All final contact sheets visually reviewed.",
+  "caption_review": "Reviewed all six Hindi-first captions and hashtags against the audience and topics. Consulted blader/humanizer (English-focused) for clarity and avoiding filler; retained the natural Hindi copy. Expanded each alt text to include visible educational content.",
+  "publication": "No upload or publication performed."
+}

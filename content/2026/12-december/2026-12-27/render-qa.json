@@ -1,0 +1,389 @@
+[
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:400",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 28,
+      "w": 952,
+      "h": 498,
+      "bottom": 526
+    },
+    "body": null,
+    "logo": {
+      "x": 453,
+      "y": 28,
+      "w": 174,
+      "h": 174,
+      "bottom": 202
+    },
+    "lessonText": "भगवान अय्यप्पा की आराधना\nDevotion, simplicity and discipline",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 1
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 467,
+      "w": 552,
+      "h": 380,
+      "bottom": 847
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "सबरीमला परंपरा\nA Kerala pilgrimage tradition.\nभगवान अय्यप्पा\nDedicated to Lord Ayyappa.\nमंडल साधना\nConcludes the Mandala season.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 2
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 496,
+      "y": 467,
+      "w": 520,
+      "h": 447,
+      "bottom": 914
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "संयम\nMany pilgrims observe restraint.\nसादगी\nSimple daily living.\nनियमित प्रार्थना\nDevotion through daily practice.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 3
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 90,
+      "y": 465,
+      "w": 900,
+      "h": 334,
+      "bottom": 799
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "दीप\nLamp\nफूल\nFlowers\nजल\nWater\nनारियल\nCoconut\nफल\nFruit\nभोग\nFood offering",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 4
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Inter:700",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 502,
+      "y": 468,
+      "w": 516,
+      "h": 425,
+      "bottom": 893
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "1\nस्वच्छ स्थान तैयार करें\nPrepare a clean space.\n2\nदीप जलाएँ\nLight a lamp safely.\n3\nअय्यप्पा का नाम लें\nOffer a prayer.\n4\nसेवा और संयम अपनाएँ\nPractice care and restraint.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 5
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 458,
+      "w": 952,
+      "h": 141,
+      "bottom": 599
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "समान भाव\nTreat others with respect.\nसामूहिक भक्ति\nValue companionship.\nसेवा\nHelp when you can.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 6
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 25,
+      "w": 952,
+      "h": 422,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 458,
+      "w": 656,
+      "h": 232,
+      "bottom": 690
+    },
+    "logo": {
+      "x": 453,
+      "y": 25,
+      "w": 174,
+      "h": 174,
+      "bottom": 199
+    },
+    "lessonText": "सादगी को जीवन में अपनाएँ।\nMake space for simplicity.\nश्रद्धा और सेवा बनाए रखें।\nCarry devotion into daily life.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 7
+  }
+]

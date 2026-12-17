@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-27",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Mandala Puja – Lord Ayyappa",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,12 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.newindianexpress.com/amp/story/states/kerala/2026/Nov/16/sabarimala-temple-to-open-for-annual-mandala-pilgrimage-season-2",
+      "https://sabarimala.kerala.gov.in/rituals.php?lang=en",
+      "https://sassbharath.org/pages/calendar"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }

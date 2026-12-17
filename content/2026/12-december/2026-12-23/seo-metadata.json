@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-01-cover.jpg",
+      "alt_text": "Lord Dattatreya and Goddess Annapurna in a warm sandstone shrine, introducing wisdom and gratitude.",
+      "sha256": "0d4a230167a15c7ca9ba0115bd7ed63253bc2f466c16d33b03c4dd42e4dd1439"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-02-dattatreya-significance.jpg",
+      "alt_text": "Dattatreya seated under a tree with cow and dogs, alongside teachings on humility and learning.",
+      "sha256": "8b11dc93481953114750140e70a6324af8820bdb892d48fa5703bd3b63beca29"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-03-annapurna-significance.jpg",
+      "alt_text": "Annapurna with a ladle and bowl, alongside notes on respecting and sharing food.",
+      "sha256": "3881695359f3e14c946d2bbbe00283681fd2ccc5d96cb9518de8ec160cf988de"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-04-puja-essentials.jpg",
+      "alt_text": "Brass puja plate with lamp, rice, flowers, water, fruit and a food offering, beneath a bilingual checklist.",
+      "sha256": "d91fff09e195e06d24ce7e2c82cc7f472664f20e9864343045ad230d6a592cf5"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-05-home-puja.jpg",
+      "alt_text": "Devotee lighting a diya before a shrine, with four optional home worship steps.",
+      "sha256": "c6bab57469f452a8ce6b5a32af7b170e94b99715e7419027c09466bd4e9f3fb9"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-06-food-gratitude.jpg",
+      "alt_text": "Hands serving rice and dal, with practical lessons on food gratitude and generosity.",
+      "sha256": "d7a13c608bc4693e5a7badae301f1e4da0f4bc8459de28e88eb2f5f442561991"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-23-dattatreya-annapurna-jayanti-07-closing.jpg",
+      "alt_text": "Dattatreya and Annapurna in a small shrine beside a closing lesson about learning and respecting food.",
+      "sha256": "2f0d953c85df9e192c455570cd59d9eceb6fb8c370e6e9a06ed973a71f16839c"
+    }
+  ]
+}

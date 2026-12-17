@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-16",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Dhanu Sankranti",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,12 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
-    "fact_checked": false,
-    "festival_date_verified": false
+    "sources": [
+      "https://www.drikpanchang.com/sankranti/dhanu-sankranti-date-time.html?year=2026",
+      "https://panchangtime.com/vrats/sankranti/dhanu-sankranti",
+      "https://timesofindia.indiatimes.com/astrology/horoscope/kharmas-2026-starts-today-what-to-do-and-avoid-till-makar-sankranti/articleshow/136735363.cms"
+    ],
+    "fact_checked": true,
+    "festival_date_verified": true
   }
 }

@@ -1,0 +1,51 @@
+{
+  "status": "draft",
+  "slide_count": 21,
+  "unique_hash_count": 21,
+  "unique_artwork_count": 21,
+  "calendar_date_check": "Drik Panchang New Delhi and Bengaluru, checked 2026-12-16",
+  "visual_contact_sheets_reviewed": true,
+  "carousels": [
+    {
+      "carousel": "2026-12-20-gita-jayanti-mokshada-ekadashi",
+      "slides": 7,
+      "dimensions": "1080x1350",
+      "sha256_verified": true,
+      "alt_text_present": true,
+      "captions_present": true,
+      "render_qa": "2026-12-20-gita-jayanti-mokshada-ekadashi/render-qa.json",
+      "owner_approval_pending": true
+    },
+    {
+      "carousel": "2026-12-21-soma-pradosh-vrat",
+      "slides": 7,
+      "dimensions": "1080x1350",
+      "sha256_verified": true,
+      "alt_text_present": true,
+      "captions_present": true,
+      "render_qa": "2026-12-21-soma-pradosh-vrat/render-qa.json",
+      "owner_approval_pending": true
+    },
+    {
+      "carousel": "2026-12-22-kannada-hanuman-jayanti",
+      "slides": 7,
+      "dimensions": "1080x1350",
+      "sha256_verified": true,
+      "alt_text_present": true,
+      "captions_present": true,
+      "render_qa": "2026-12-22-kannada-hanuman-jayanti/render-qa.json",
+      "owner_approval_pending": true
+    }
+  ],
+  "visual_revisions": [
+    "Gita slide 3: clearer title area and Vishnu shrine placement",
+    "Pradosh slide 5: devotee visible beside the instructional panel",
+    "Hanuman slide 5: family and shrine visible beside the instructional panel"
+  ],
+  "calendar_sources_checked": [
+    "https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2026",
+    "https://www.drikpanchang.com/panchang/day-panchang.html?date=21%2F12%2F2026",
+    "https://www.drikpanchang.com/vrats/pradosha/soma-pradosha/soma-pradosha-date-time.html?date=21%2F12%2F2026",
+    "https://www.drikpanchang.com/kannada/festivals/hanuman-jayanti/hanuman-jayanti-date-time.html?geoname-id=1277333&year=2026"
+  ]
+}

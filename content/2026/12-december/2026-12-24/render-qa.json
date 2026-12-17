@@ -1,0 +1,389 @@
+[
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:400",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 28,
+      "w": 952,
+      "h": 498,
+      "bottom": 526
+    },
+    "body": null,
+    "logo": {
+      "x": 453,
+      "y": 28,
+      "w": 174,
+      "h": 174,
+      "bottom": 202
+    },
+    "lessonText": "भगवान शिव का नटराज स्वरूप\nThe sacred dance of Lord Shiva",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 1
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 467,
+      "w": 552,
+      "h": 413,
+      "bottom": 880
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "तमिल शैव परंपरा\nA Tamil Shaiva observance.\nनटराज की आराधना\nHonours Shiva as Nataraja.\nआर्द्रा नक्षत्र\nAssociated with Ardra nakshatra.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 2
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 496,
+      "y": 467,
+      "w": 520,
+      "h": 413,
+      "bottom": 880
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "डमरू\nSymbol of creation.\nअग्नि\nSymbol of transformation.\nउठा हुआ चरण\nAssociated with grace and liberation.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 3
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 90,
+      "y": 465,
+      "w": 900,
+      "h": 334,
+      "bottom": 799
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "दीपक\nLamp\nबेलपत्र\nBilva leaves\nजल\nWater\nफूल\nFlowers\nफल\nFruit\nभोग\nFood offering",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 4
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Inter:700",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 502,
+      "y": 468,
+      "w": 516,
+      "h": 425,
+      "bottom": 893
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "1\nस्वच्छ स्थान चुनें\nPrepare a clean space.\n2\nदीप प्रज्वलित करें\nLight a diya safely.\n3\nशिव का नाम लें\nOffer a prayer.\n4\nशांत समय बिताएँ\nReflect in silence.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 5
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 135,
+      "y": 474,
+      "w": 810,
+      "h": 380,
+      "bottom": 854
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "मंदिर दर्शन\nDevotees visit Shiva temples.\nतिरुवातिरै कली\nA traditional sweet offering.\nकूटू का भोग\nVegetable kootu is also customary.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 6
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 25,
+      "w": 952,
+      "h": 422,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 505,
+      "w": 730,
+      "h": 273,
+      "bottom": 778
+    },
+    "logo": {
+      "x": 453,
+      "y": 25,
+      "w": 174,
+      "h": 174,
+      "bottom": 199
+    },
+    "lessonText": "परिवर्तन को स्वीकार करें।\nWelcome life's changes.\nशांत मन से आगे बढ़ें।\nMove forward with a calm mind.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 7
+  }
+]

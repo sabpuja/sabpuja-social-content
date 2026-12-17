@@ -1,0 +1,389 @@
+[
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:400",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 28,
+      "w": 952,
+      "h": 498,
+      "bottom": 526
+    },
+    "body": null,
+    "logo": {
+      "x": 453,
+      "y": 28,
+      "w": 174,
+      "h": 174,
+      "bottom": 202
+    },
+    "lessonText": "हनुमान व्रतम्, भक्ति और सेवा\nHanuman Vratam, devotion and service",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 1
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 467,
+      "w": 552,
+      "h": 447,
+      "bottom": 914
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "कर्नाटक की परंपरा\nA regional Hanuman observance.\nशुक्ल त्रयोदशी\nObserved in Margashirsha.\nहनुमान जी की भक्ति\nRemember Anjaneya with devotion.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 2
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 496,
+      "y": 467,
+      "w": 520,
+      "h": 447,
+      "bottom": 914
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "साहस और विनम्रता\nBe courageous and humble.\nनिष्ठा और भक्ति\nRemember dedication and devotion.\nनिःस्वार्थ सेवा\nHelp others without expectation.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 3
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 90,
+      "y": 465,
+      "w": 900,
+      "h": 334,
+      "bottom": 799
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "दीपक\nDiya\nफूल\nFlowers\nस्वच्छ जल\nClean water\nफल\nFruit\nचालीसा / पाठ\nChalisa or prayer\nप्रसाद\nPrasad",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 4
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Inter:700",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 502,
+      "y": 468,
+      "w": 516,
+      "h": 425,
+      "bottom": 893
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "1\nपूजा स्थान तैयार करें\nPrepare the prayer space.\n2\nदीप और फूल अर्पित करें\nOffer a diya and flowers.\n3\nराम नाम का स्मरण करें\nRemember Lord Rama.\n4\nहनुमान चालीसा पढ़ें\nRead or listen to the Chalisa.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1159,
+        1358
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 5
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 24,
+      "w": 952,
+      "h": 423,
+      "bottom": 447
+    },
+    "body": {
+      "x": 135,
+      "y": 474,
+      "w": 810,
+      "h": 380,
+      "bottom": 854
+    },
+    "logo": {
+      "x": 453,
+      "y": 24,
+      "w": 174,
+      "h": 174,
+      "bottom": 198
+    },
+    "lessonText": "मंगलवार, 22 दिसंबर\n22 December 2026 • Bengaluru\nमार्गशीर्ष शुक्ल त्रयोदशी\nKannada Hanuman Vratam.\nक्षेत्र के अनुसार तिथि\nOther regions observe on different dates.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 6
+  },
+  {
+    "fonts": [
+      "Inter:400",
+      "Inter:500",
+      "Inter:600",
+      "Noto Sans Devanagari:600",
+      "Noto Sans Devanagari:700",
+      "Poppins:700"
+    ],
+    "hi": true,
+    "poppins": true,
+    "inter": true,
+    "head": {
+      "x": 64,
+      "y": 25,
+      "w": 952,
+      "h": 422,
+      "bottom": 447
+    },
+    "body": {
+      "x": 64,
+      "y": 505,
+      "w": 730,
+      "h": 310,
+      "bottom": 815
+    },
+    "logo": {
+      "x": 453,
+      "y": 25,
+      "w": 174,
+      "h": 174,
+      "bottom": 199
+    },
+    "lessonText": "साहस, भक्ति और सेवा को जीवन में अपनाएँ।\nCarry courage, devotion and service into daily life.\nश्रीराम और हनुमान जी का स्मरण करें।\nRemember Lord Rama and Hanuman.",
+    "cta": {
+      "x": 200,
+      "y": 1263,
+      "w": 680,
+      "h": 64,
+      "bottom": 1327
+    },
+    "overflow": [],
+    "image": [
+      [
+        true,
+        1122,
+        1402
+      ],
+      [
+        true,
+        1254,
+        1254
+      ]
+    ],
+    "slide": 7
+  }
+]

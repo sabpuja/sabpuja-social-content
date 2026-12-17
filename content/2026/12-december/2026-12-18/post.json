@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-18",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Kharmas — Significance and traditions",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,7 +45,11 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/sankranti/dhanu-sankranti-date-time.html?lang=en&year=2026",
+      "https://www.drikpanchang.com/sankranti/makar-sankranti-date-time.html?year=2027",
+      "https://timesofindia.indiatimes.com/religion/rituals-puja/kharmas-2026-begins-december-16-plan-weddings-and-griha-pravesh-before-the-month-long-pause/articleshow/136702480.cms"
+    ],
     "fact_checked": false,
     "festival_date_verified": false
   }

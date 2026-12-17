@@ -1,0 +1,66 @@
+{
+  "batch": "04",
+  "date_range": "2026-12-23 to 2026-12-25",
+  "status": "draft",
+  "owner_approval": "pending",
+  "carousel_count": 3,
+  "slides": 21,
+  "distinct_slide_sha256": 21,
+  "distinct_artwork_sha256": 21,
+  "dimensions": "1080 x 1350",
+  "posts": [
+    {
+      "title": "Dattatreya Jayanti & Annapurna Jayanti",
+      "folder": "2026-12-23-dattatreya-annapurna-jayanti",
+      "day": 23,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.drikpanchang.com/panchang/day-panchang.html?date=23%2F12%2F2026",
+        "https://www.drikpanchang.com/festivals/dattatreya/dattatreya-jayanti-date-time.html?year=2026"
+      ],
+      "date_check": "verified for New Delhi",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Arudra Darshan – Lord Nataraja",
+      "folder": "2026-12-24-arudra-darshan",
+      "day": 24,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://www.drikpanchang.com/festivals/arudra-darshan/arudra-darshan-date-time.html?year=2026",
+        "https://panchangtime.com/festivals/arudra-darshan/chennai",
+        "https://navapanchangam.com/panchangam/chennai/2026-12-24"
+      ],
+      "date_check": "verified for New Delhi and Chennai",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "title": "Tulsi – Sacred Plant and Spiritual Significance",
+      "folder": "2026-12-25-tulsi-spiritual-significance",
+      "day": 25,
+      "slide_count": 7,
+      "artwork_count": 7,
+      "render_qa": "pass",
+      "visual_review": "pass; contact sheet reviewed",
+      "source_links": [
+        "https://deityworship.com/tulasi-worship/",
+        "https://www.iskconpanihati.com/sevas/tulasi-seva",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9573401/"
+      ],
+      "date_check": "educational post; festival date not applicable",
+      "status": "draft",
+      "approved": false
+    }
+  ],
+  "visual_adjustment": "23 Dec slide 7: moved and compacted panel to avoid covering deity faces",
+  "caption_review": "Reviewed all six captions for plain phrasing and audience fit, applying relevant editorial principles from blader/humanizer; the skill itself is primarily for English prose.",
+  "publication": "No upload or publication performed."
+}

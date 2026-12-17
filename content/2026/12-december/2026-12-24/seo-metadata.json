@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "slide-01.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-01-cover.jpg",
+      "alt_text": "Bronze Nataraja within a ring of flame in a Tamil temple sanctum.",
+      "sha256": "227b2ea24d86d6a7529150581af0f02e9a3feb0234477cef77db6acd1a090f0d"
+    },
+    {
+      "slide": 2,
+      "file": "slide-02.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-02-festival-significance.jpg",
+      "alt_text": "Nataraja bronze on a pedestal beside notes on the Tamil Shaiva observance.",
+      "sha256": "2cc92939d2f95cfe788db22302c3391deac3cd90e92ba4e5f6188ed1261d12ea"
+    },
+    {
+      "slide": 3,
+      "file": "slide-03.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-03-nataraja-symbolism.jpg",
+      "alt_text": "Nataraja bronze showing the drum, flame and raised foot with symbolic meanings.",
+      "sha256": "45a8be2cc8c935a2fa31531eea6588bbaa29fd8879034ed66bb178591bcfc2d0"
+    },
+    {
+      "slide": 4,
+      "file": "slide-04.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-04-puja-essentials.jpg",
+      "alt_text": "Traditional brass plate with bilva leaves, flowers, lamp, water, fruit and food offering.",
+      "sha256": "ced5b72f4535f1cf0f280651cd664569d85f00f81d73e25908b378894310b39d"
+    },
+    {
+      "slide": 5,
+      "file": "slide-05.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-05-home-worship.jpg",
+      "alt_text": "Tamil devotee offering flowers near a Shiva shrine beside four simple worship suggestions.",
+      "sha256": "c059c2056b73e07d9a7837090d09460d2ffabfd6e41a2aa39481b307ddefaa02"
+    },
+    {
+      "slide": 6,
+      "file": "slide-06.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-06-tamil-traditions.jpg",
+      "alt_text": "Traditional thiruvathirai kali and vegetable kootu below three notes on Tamil customs.",
+      "sha256": "f973b996e5ac5ad618b3ab020cc82706d04182aca967115818af945b6e46fd7b"
+    },
+    {
+      "slide": 7,
+      "file": "slide-07.jpg",
+      "seo_filename": "2026-12-24-arudra-darshan-07-closing.jpg",
+      "alt_text": "Small bronze Nataraja and diya beside a message about change and calm.",
+      "sha256": "dfd1ff0a0bbdc9cd08c9657d1d4f262f471c37a84ac4540f7fc7835888a42afe"
+    }
+  ]
+}

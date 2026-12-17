@@ -1,0 +1,168 @@
+{
+  "status": "draft",
+  "slides": 112,
+  "unique_sha256": 112,
+  "posts": [
+    {
+      "date": "2026-12-16",
+      "batch": 1,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-16/render-qa.json",
+      "seo_metadata": "2026-12-16/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-17",
+      "batch": 2,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-17/render-qa.json",
+      "seo_metadata": "2026-12-17/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-18",
+      "batch": 2,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-18/render-qa.json",
+      "seo_metadata": "2026-12-18/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-19",
+      "batch": 2,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-19/render-qa.json",
+      "seo_metadata": "2026-12-19/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-20",
+      "batch": 3,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-20/render-qa.json",
+      "seo_metadata": "2026-12-20/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-21",
+      "batch": 3,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-21/render-qa.json",
+      "seo_metadata": "2026-12-21/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-22",
+      "batch": 3,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-22/render-qa.json",
+      "seo_metadata": "2026-12-22/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-23",
+      "batch": 4,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-23/render-qa.json",
+      "seo_metadata": "2026-12-23/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-24",
+      "batch": 4,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-24/render-qa.json",
+      "seo_metadata": "2026-12-24/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-25",
+      "batch": 4,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-25/render-qa.json",
+      "seo_metadata": "2026-12-25/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-26",
+      "batch": 5,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-26/render-qa.json",
+      "seo_metadata": "2026-12-26/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-27",
+      "batch": 5,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-27/render-qa.json",
+      "seo_metadata": "2026-12-27/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-28",
+      "batch": 5,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-28/render-qa.json",
+      "seo_metadata": "2026-12-28/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-29",
+      "batch": 6,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-29/render-qa.json",
+      "seo_metadata": "2026-12-29/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-30",
+      "batch": 6,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-30/render-qa.json",
+      "seo_metadata": "2026-12-30/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    },
+    {
+      "date": "2026-12-31",
+      "batch": 6,
+      "slides": 7,
+      "source_hashes_match": true,
+      "render_qa": "2026-12-31/render-qa.json",
+      "seo_metadata": "2026-12-31/seo-metadata.json",
+      "status": "draft",
+      "approved": false
+    }
+  ],
+  "notes": "Source render QA and batch review evidence copied. Canonical slide filenames retained for publishing compatibility; original descriptive filenames and alt text mapped in seo-metadata.json. No new editorial approval or source verification asserted."
+}

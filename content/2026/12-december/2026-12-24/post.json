@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "post_id": "sabpuja-2026-12-24",
   "brand": "SabPuja",
-  "title": "Unassigned draft",
+  "title": "Arudra Darshan – Lord Nataraja",
   "category": "spiritual-knowledge",
   "language": "en",
   "content_type": "carousel",
@@ -45,8 +45,12 @@
   "hashtags_file": "hashtags.txt",
   "pinned_comment_file": "pinned-comment.txt",
   "research": {
-    "sources": [],
+    "sources": [
+      "https://www.drikpanchang.com/festivals/arudra-darshan/arudra-darshan-date-time.html?year=2026",
+      "https://panchangtime.com/festivals/arudra-darshan/chennai",
+      "https://navapanchangam.com/panchangam/chennai/2026-12-24"
+    ],
     "fact_checked": false,
-    "festival_date_verified": false
+    "festival_date_verified": true
   }
 }
